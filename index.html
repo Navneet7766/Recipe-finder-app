@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">👨‍🍳 Recipe Finder</div>
+  </div>
+
+  <div class="content">
+    <h1>Find Your Perfect Recipe</h1>
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Search for recipes, ingredients, or cuisines" />
+      <button>Search</button>
+    </div>
+    <div class="filters">
+      <button class="filter-btn" data-category="all">All</button>
+      <button class="filter-btn" data-category="vegetarian">Vegetarian</button>
+      <button class="filter-btn" data-category="vegan">Vegan</button>
+      <button class="filter-btn" data-category="gluten-free">Gluten-Free</button>
+      <button class="filter-btn" data-category="dessert">Dessert</button>
+      <button class="filter-btn" data-category="quick-easy">Quick & Easy</button>
+    </div>
+<!--popular recipe cards-->
+<section class="popular-recipes-section">
+  <h2 id="recipe-heading">Popular Recipes</h2>
+  <div class="recipe-cards">
+    
+    <!-- Homemade Margherita Pizza -->
+    <div class="recipe-card" data-category="popular">
+      <img src="https://cdn.pixabay.com/photo/2023/05/28/14/13/ai-generated-8023787_1280.jpg" alt="Pizza">
+      <span class="time-tag">30 min</span>
+      <div class="card-content">
+        <h3>Homemade Margherita Pizza</h3>
+        <p class="rating">⭐ 4.8 (120)</p>
+        <p class="calories">🔥 420 cal</p>
+        <span class="tag">Italian</span>
+        <button class="view-btn">View ➜</button>
+      </div>
+    </div>
+
+    <!-- Grilled Garlic Butter Steak -->
+    <div class="recipe-card" data-category="popular">
+      <img src="https://cdn.pixabay.com/photo/2016/06/15/20/37/grill-1459888_1280.jpg" alt="Grilled Garlic Butter Steak" width="100%">
+      <span class="time-tag">45 min</span>
+      <div class="card-content">
+        <h3>Grilled Garlic Butter Steak</h3>
+        <p class="rating">⭐ 4.9 (95)</p>
+        <p class="calories">🔥 550 cal</p>
+        <span class="tag">American</span>
+        <button class="view-btn">View ➜</button>
+      </div>
+    </div>
+
+    <!-- Creamy Mashroom pasta -->
+    <div class="recipe-card" data-category="popular">
+      <img src="https://cdn.pixabay.com/photo/2025/06/02/15/13/pasta-9637406_1280.jpg" alt="Pasta">
+      <span class="time-tag">25 min</span>
+      <div class="card-content">
+        <h3>Creamy Mushroom Pasta</h3>
+        <p class="rating">⭐ 4.7 (85)</p>
+        <p class="calories">🔥 380 cal</p>
+        <span class="tag">Italian</span>
+        <button class="view-btn">View ➜</button>
+      </div>
+    </div>
+<!-- Palak Paneer -->
+<div class="recipe-card" data-category="popular">
+  <img src="https://media.istockphoto.com/id/669280812/photo/tasty-palak-paneer-served-with-nan-naan-roti-chapati-fulka-tandoori-naan-indian-bread.jpg?s=612x612&w=0&k=20&c=Do8EpmmcUEHeKC6VQhmHtWTWr8KSdpeaFNGY2vQqWNs=" alt="Palak Paneer">
+  <span class="time-tag">35 min</span>
+  <div class="card-content">
+    <h3>Palak Paneer</h3>
+    <p class="rating">⭐ 4.9 (1480)</p>
+    <p class="calories">🔥 350 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Channa Masala -->
+<div class="recipe-card" data-category="popular">
+  <img src="https://media.istockphoto.com/id/1182758935/photo/homemade-indian-chickpea-chana-masala.jpg?s=612x612&w=0&k=20&c=t9hk82loyPEu37eFnA8v-oKGscX4_ektoiwUsXVsegs=" alt="Channa Masala">
+  <span class="time-tag">40 min</span>
+  <div class="card-content">
+    <h3>Channa Masala</h3>
+    <p class="rating">⭐ 4.7 (700+)</p>
+    <p class="calories">🔥 413 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Chocolate Lava Cake -->
+<div class="recipe-card" data-category="popular">
+  <img src="https://cdn.pixabay.com/photo/2024/04/21/18/43/ai-generated-8711271_1280.jpg" alt="Chocolate Lava Cake">
+  <span class="time-tag">20 min</span>
+  <div class="card-content">
+    <h3>Chocolate Lava Cake</h3>
+    <p class="rating">⭐ 4.8 (32)</p>
+    <p class="calories">🔥 394 cal</p>
+    <span class="tag">Dessert</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Butter Chicken -->
+<div class="recipe-card" data-category="popular">
+  <img src="https://cdn.pixabay.com/photo/2020/05/10/13/53/naan-5154130_1280.jpg" alt="Butter Chicken">
+  <span class="time-tag">45 min</span>
+  <div class="card-content">
+    <h3>Butter Chicken</h3>
+    <p class="rating">⭐ 4.8 (1200+)</p>
+    <p class="calories">🔥 385 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Beef Tacos -->
+<div class="recipe-card" data-category="popular">
+  <img src="https://cdn.pixabay.com/photo/2024/06/06/11/53/ai-generated-8812572_1280.jpg" alt="Beef Tacos">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Beef Tacos</h3>
+    <p class="rating">⭐ 4.7 (200+)</p>
+    <p class="calories">🔥 432 cal</p>
+    <span class="tag">Mexican</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Tiramisu -->
+<div class="recipe-card" data-category="popular">
+  <img src="https://cdn.pixabay.com/photo/2023/10/26/14/31/cake-8342822_1280.jpg" alt="Tiramisu">
+  <span class="time-tag">25 min</span>
+  <div class="card-content">
+    <h3>Tiramisu</h3>
+    <p class="rating">⭐ 4.8 (900+)</p>
+    <p class="calories">🔥 297 cal</p>
+    <span class="tag">Italian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+<!--  Vegetable Biryani -->
+<div class="recipe-card" data-category="vegetarian">
+  <img src="https://cdn.pixabay.com/photo/2024/01/18/17/23/ai-generated-8517268_1280.jpg" alt="Vegetable Biryani">
+  <span class="time-tag">50 min</span>
+  <div class="card-content">
+    <h3>Vegetable Biryani</h3>
+    <p class="rating">⭐ 4.9 (780+)</p>
+    <p class="calories">🔥 390 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Paneer Butter Masala -->
+<div class="recipe-card" data-category="vegetarian">
+  <img src="https://cdn.pixabay.com/photo/2022/03/02/12/42/paneer-7043099_1280.jpg" alt="Paneer Butter Masala">
+  <span class="time-tag">40 min</span>
+  <div class="card-content">
+    <h3>Paneer Butter Masala</h3>
+    <p class="rating">⭐ 4.8 (990+)</p>
+    <p class="calories">🔥 420 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Mushroom Risotto -->
+<div class="recipe-card" data-category="vegetarian">
+  <img src="https://cdn.pixabay.com/photo/2019/09/06/19/29/rice-4457143_1280.jpg" alt="Mushroom Risotto">
+  <span class="time-tag">45 min</span>
+  <div class="card-content">
+    <h3>Mushroom Risotto</h3>
+    <p class="rating">⭐ 4.7 (510)</p>
+    <p class="calories">🔥 360 cal</p>
+    <span class="tag">Italian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+<!--  Vegetable Stir Fry -->
+<div class="recipe-card" data-category="vegetarian">
+  <img src="https://cdn.pixabay.com/photo/2011/05/25/14/49/fry-up-7627_1280.jpg" alt="Vegetable Stir Fry">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Vegetable Stir Fry</h3>
+    <p class="rating">⭐ 4.6 (470)</p>
+    <p class="calories">🔥 310 cal</p>
+    <span class="tag">Asian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Stuffed Bell Peppers -->
+<div class="recipe-card" data-category="vegetarian">
+  <img src="https://cdn.pixabay.com/photo/2017/04/24/10/13/stuffed-pepper-2255998_1280.jpg" alt="Stuffed Bell Peppers">
+  <span class="time-tag">40 min</span>
+  <div class="card-content">
+    <h3>Stuffed Bell Peppers</h3>
+    <p class="rating">⭐ 4.7 (610)</p>
+    <p class="calories">🔥 340 cal</p>
+    <span class="tag">Mediterranean</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+
+<!--vegan--->
+
+<!--<div class="recipe-card" data-category="vegan">
+  <img src="https://cdn.pixabay.com/photo/2015/06/10/01/32/chickpeas-803732_1280.jpg" alt="Chana Masala">
+  <span class="time-tag">35 min</span>
+  <div class="card-content">
+    <h3>Chana Masala</h3>
+    <p class="rating">⭐ 4.8 (530)</p>
+    <p class="calories">🔥 350 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>-->
+
+<div class="recipe-card" data-category="vegan">
+  <img src="https://media.istockphoto.com/id/1155044772/photo/vegan-tortillas-with-quinoa-asparagus-beans-vegetables-and-guacamole.jpg?s=612x612&w=0&k=20&c=-y7QWyuZ0jOzwelcDTterjpQc59rTTrdI59W8v1euX8=" alt="Vegan Tacos">
+  <span class="time-tag">25 min</span>
+  <div class="card-content">
+    <h3>Vegan Tacos</h3>
+    <p class="rating">⭐ 4.7 (610)</p>
+    <p class="calories">🔥 300 cal</p>
+    <span class="tag">Mexican</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--<div class="recipe-card" data-category="vegan">
+  <img src="https://cdn.pixabay.com/photo/2017/05/07/08/56/stir-fry-2292806_1280.jpg" alt="Vegetable Stir Fry">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Vegetable Stir Fry</h3>
+    <p class="rating">⭐ 4.6 (470)</p>
+    <p class="calories">🔥 310 cal</p>
+    <span class="tag">Asian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>-->
+<div class="recipe-card" data-category="vegan">
+  <img src="https://media.istockphoto.com/id/1338761238/photo/moroccan-sweet-potato-lentil-soup-garnished-with-fresh-herbs.jpg?s=612x612&w=0&k=20&c=NWEP3cqCrwurp9SOYzKf-lS2kLH8581YC4p2WSgMxto=" alt="Lentil Soup">
+  <span class="time-tag">40 min</span>
+  <div class="card-content">
+    <h3>Lentil Soup</h3>
+    <p class="rating">⭐ 4.5 (390)</p>
+    <p class="calories">🔥 280 cal</p>
+    <span class="tag">Middle Eastern</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--<div class="recipe-card" data-category="vegan">
+  <img src="https://cdn.pixabay.com/photo/2016/10/23/02/01/stuffed-pepper-1766464_1280.jpg" alt="Stuffed Bell Peppers">
+  <span class="time-tag">50 min</span>
+  <div class="card-content">
+    <h3>Stuffed Bell Peppers</h3>
+    <p class="rating">⭐ 4.7 (420)</p>
+    <p class="calories">🔥 370 cal</p>
+    <span class="tag">American</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>-->
+
+<div class="recipe-card" data-category="vegan">
+  <img src="https://media.istockphoto.com/id/1047798504/photo/bowl-dish-with-brown-rice-cucumber-tomato-green-peas-red-cabbage-chickpea-fresh-lettuce-salad.jpg?s=612x612&w=0&k=20&c=xAXkGII7E_NJ_JH2Sz9oy307EbowN5u_UODDM1K019g=" alt="Vegan Buddha Bowl">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Vegan Buddha Bowl</h3>
+    <p class="rating">⭐ 4.9 (680)</p>
+    <p class="calories">🔥 320 cal</p>
+    <span class="tag">Fusion</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="vegan">
+  <img src="https://media.istockphoto.com/id/1829507974/photo/sesame-peanut-noodles.jpg?s=612x612&w=0&k=20&c=PhAjiqnQw_ARFWyAqgZZz89XT6Wj3dPptw8i_GGWSvg=" alt="Vegan Pad Thai">
+  <span class="time-tag">35 min</span>
+  <div class="card-content">
+    <h3>Vegan Pad Thai</h3>
+    <p class="rating">⭐ 4.6 (510)</p>
+    <p class="calories">🔥 340 cal</p>
+    <span class="tag">Thai</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="vegan">
+  <img src="https://media.istockphoto.com/id/598701528/photo/cauliflower-in-curry-sauce-close-up-horizontal.jpg?s=612x612&w=0&k=20&c=EisoiPRsBCbdcZhlUrcvL5PVA94MBDWez_pP-fuLjQY=" alt="Roasted Cauliflower Curry">
+  <span class="time-tag">45 min</span>
+  <div class="card-content">
+    <h3>Roasted Cauliflower Curry</h3>
+    <p class="rating">⭐ 4.8 (560)</p>
+    <p class="calories">🔥 360 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--Gluten-Free-->
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://media.istockphoto.com/id/506583996/photo/grilled-chicken-with-quinoa-and-brown-rice-salad.jpg?s=612x612&w=0&k=20&c=mgAqaQ28v4V8r4E5jVVI7DXYmAEAjkI3d7rVXsTSb4U=" alt="Grilled Chicken with Quinoa Salad">
+  <span class="time-tag">35 min</span>
+  <div class="card-content">
+    <h3>Grilled Chicken with Quinoa Salad</h3>
+    <p class="rating">⭐ 4.7 (520)</p>
+    <p class="calories">🔥 420 cal</p>
+    <span class="tag">High Protein</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--<div class="recipe-card" data-category="gluten-free">
+  <img src="https://cdn.pixabay.com/photo/2016/02/18/20/08/chana-masala-1209360_1280.jpg" alt="Chana Masala">
+  <span class="time-tag">25 min</span>
+  <div class="card-content">
+    <h3>Chana Masala</h3>
+    <p class="rating">⭐ 4.6 (430)</p>
+    <p class="calories">🔥 330 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>-->
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://cdn.pixabay.com/photo/2017/04/24/10/13/stuffed-pepper-2255998_1280.jpg" alt="Stuffed Bell Peppers">
+  <span class="time-tag">40 min</span>
+  <div class="card-content">
+    <h3>Stuffed Bell Peppers</h3>
+    <p class="rating">⭐ 4.5 (310)</p>
+    <p class="calories">🔥 280 cal</p>
+    <span class="tag">Vegetarian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://media.istockphoto.com/id/1047798504/photo/bowl-dish-with-brown-rice-cucumber-tomato-green-peas-red-cabbage-chickpea-fresh-lettuce-salad.jpg?s=612x612&w=0&k=20&c=xAXkGII7E_NJ_JH2Sz9oy307EbowN5u_UODDM1K019g=" alt="Vegan Buddha Bowl">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Vegan Buddha Bowl</h3>
+    <p class="rating">⭐ 4.8 (390)</p>
+    <p class="calories">🔥 340 cal</p>
+    <span class="tag">Vegan</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://media.istockphoto.com/id/1338761238/photo/moroccan-sweet-potato-lentil-soup-garnished-with-fresh-herbs.jpg?s=612x612&w=0&k=20&c=NWEP3cqCrwurp9SOYzKf-lS2kLH8581YC4p2WSgMxto=" alt="Lentil Soup">
+  <span class="time-tag">28 min</span>
+  <div class="card-content">
+    <h3>Lentil Soup</h3>
+    <p class="rating">⭐ 4.6 (480)</p>
+    <p class="calories">🔥 290 cal</p>
+    <span class="tag">Comfort</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://media.istockphoto.com/id/866547842/photo/spaghetti-pesto-with-zucchini-still-life.jpg?s=612x612&w=0&k=20&c=SiHkMaZyy8UyXrFOiSY43lXXMNU9aORMPWPyoPrTxk8=" alt="Zucchini Noodles with Pesto">
+  <span class="time-tag">20 min</span>
+  <div class="card-content">
+    <h3>Zucchini Noodles with Pesto</h3>
+    <p class="rating">⭐ 4.4 (270)</p>
+    <p class="calories">🔥 220 cal</p>
+    <span class="tag">Low Carb</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://media.istockphoto.com/id/1461763640/photo/fried-salmon-fillet-asparagus-and-fried-tomatoes-on-wooden-background.jpg?s=612x612&w=0&k=20&c=L5sXBA-f5TPauqI5UGJ16MvYPETP5KD8Kx6YFNPVJj8=" alt="Baked Salmon with Asparagus">
+  <span class="time-tag">25 min</span>
+  <div class="card-content">
+    <h3>Baked Salmon with Asparagus</h3>
+    <p class="rating">⭐ 4.9 (610)</p>
+    <p class="calories">🔥 370 cal</p>
+    <span class="tag">Seafood</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<div class="recipe-card" data-category="gluten-free">
+  <img src="https://media.istockphoto.com/id/1500081510/photo/thai-sweet-sticky-rice-with-mango.jpg?s=612x612&w=0&k=20&c=6lcckY9MQPT2z1qIaNAv9XXwz89kZ82lsUL040rYets=" alt="Mango Sticky Rice">
+  <span class="time-tag">45 min</span>
+  <div class="card-content">
+    <h3>Mango Sticky Rice</h3>
+    <p class="rating">⭐ 4.7 (550)</p>
+    <p class="calories">🔥 360 cal</p>
+    <span class="tag">Thai</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--Quick and Easy-->
+
+<!--Vegetable Stir Fry 
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/588595864/photo/steaming-mixed-vegetables-in-the-wok-asian-style-cooking.jpg?s=612x612&w=0&k=20&c=NZWe4QUwFmEqPAwHa3s0u3Zak6JjlRm36gMgmXx8roA=" alt="Vegetable Stir Fry">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Vegetable Stir Fry</h3>
+    <p class="rating">⭐ 4.6 (470)</p>
+    <p class="calories">🔥 310 cal</p>
+    <span class="tag">Asian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>-->
+
+<!-- Grilled Cheese Sandwich -->
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/1079003392/photo/cheese-toast.jpg?s=612x612&w=0&k=20&c=vsugRVfW3JRaQQZOH6hiYOA1IID-H2rva2ek1IIOdBo=" alt="Grilled Cheese Sandwich">
+  <span class="time-tag">15 min</span>
+  <div class="card-content">
+    <h3>Grilled Cheese</h3>
+    <p class="rating">⭐ 4.5 (620)</p>
+    <p class="calories">🔥 430 cal</p>
+    <span class="tag">American</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Chickpea Salad -->
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/663290162/photo/vegetarian-stew-with-chickpeas.jpg?s=612x612&w=0&k=20&c=xzf98TWYHAirWN2VJAIJrTB9vnyLEn-hJLBuGQ1Q4yw=" alt="Chickpea Salad">
+  <span class="time-tag">10 min</span>
+  <div class="card-content">
+    <h3>Chickpea Salad</h3>
+    <p class="rating">⭐ 4.6 (400)</p>
+    <p class="calories">🔥 290 cal</p>
+    <span class="tag">Salad</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Egg Fried Rice -->
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/945606006/photo/chicken-fried-rice.jpg?s=612x612&w=0&k=20&c=n3p_r97vJlp013wlxD5WyDYviR0ADj6LiS5QKOYYQLY=" alt="Egg Fried Rice">
+  <span class="time-tag">25 min</span>
+  <div class="card-content">
+    <h3>Egg Fried Rice</h3>
+    <p class="rating">⭐ 4.7 (580)</p>
+    <p class="calories">🔥 350 cal</p>
+    <span class="tag">Chinese</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Pasta Aglio e Olio -->
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/530003298/photo/spaghetti-aglio-e-olio-with-fresh-parsley.jpg?s=612x612&w=0&k=20&c=FdgD3w9RVZm1ceUhRSvT3HZBoyJNa2JEMgIg9A1RFRo=" alt="Pasta Aglio e Olio">
+  <span class="time-tag">20 min</span>
+  <div class="card-content">
+    <h3>Pasta Aglio e Olio</h3>
+    <p class="rating">⭐ 4.7 (740)</p>
+    <p class="calories">🔥 390 cal</p>
+    <span class="tag">Italian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Banana Oat Pancakes -->
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/1323567398/photo/banana-pancake-drenched-in-honey-or-maple-syrup-with-banana-slices-on-top.jpg?s=612x612&w=0&k=20&c=GwXiLNaT7sB25UOiGpe4LRgQSQoSooZYzQ1WCU5rsFI=" alt="Banana Oat Pancakes">
+  <span class="time-tag">20 min</span>
+  <div class="card-content">
+    <h3>Banana Oat Pancakes</h3>
+    <p class="rating">⭐ 4.8 (600)</p>
+    <p class="calories">🔥 320 cal</p>
+    <span class="tag">Breakfast</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Instant Ramen Upgrade -->
+<div class="recipe-card" data-category="quick-easy">
+  <img src="https://media.istockphoto.com/id/1173627362/photo/top-view-tom-yum-kung-on-wooden-background-its-local-in-thai-food-prawn-soup-is-popular-and.jpg?s=612x612&w=0&k=20&c=5fHlvVTTNkZre4TEK1RrgQ4Wj4-H0X1sJ30aT2qu1Ps=" alt="Instant Ramen">
+  <span class="time-tag">10 min</span>
+  <div class="card-content">
+    <h3>Instant Ramen Up</h3>
+    <p class="rating">⭐ 4.4 (520)</p>
+    <p class="calories">🔥 410 cal</p>
+    <span class="tag">Fusion</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Dessert  -->
+
+<!--Gulab Jamun-->
+
+<div class="recipe-card" data-category="dessert">
+  <img src="https://media.istockphoto.com/id/503178043/photo/gulab-jamun-in-sind.jpg?s=612x612&w=0&k=20&c=_6GqqLSh625s4W8VWB-jgSQG207zqaSU5OtU5hHkoy0=" alt="Gulab Jamun">
+  <span class="time-tag">30 min</span>
+  <div class="card-content">
+    <h3>Gulab Jamun</h3>
+    <p class="rating">⭐ 4.9 (900+)</p>
+    <p class="calories">🔥 320 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!-- Mango Sticky Rice -->
+<div class="recipe-card" data-category="dessert">
+  <img src="https://media.istockphoto.com/id/1221196684/photo/ripe-mango-and-sticky-rice-with-coconut-milk-on-white-wood-background.jpg?s=612x612&w=0&k=20&c=jixDq_8b6dul_552fXGnSUoUUUoldOjpIiKOoj9XBHo=" alt="Mango Sticky Rice">
+  <span class="time-tag">35 min</span>
+  <div class="card-content">
+    <h3>Mango Sticky Rice</h3>
+    <p class="rating">⭐ 4.7 (430)</p>
+    <p class="calories">🔥 290 cal</p>
+    <span class="tag">Thai</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Cheesecake -->
+<div class="recipe-card" data-category="dessert">
+  <img src="https://media.istockphoto.com/id/947323980/photo/summer-berry-cheesecake-cut-into-slices.jpg?s=612x612&w=0&k=20&c=nPg_rmuGvs2dFNTxBagFMtRIWAQu9INy07qvRcZId4g=" alt="Cheesecake">
+  <span class="time-tag">50 min</span>
+  <div class="card-content">
+    <h3>Classic Cheesecake</h3>
+    <p class="rating">⭐ 4.8 (850)</p>
+    <p class="calories">🔥 410 cal</p>
+    <span class="tag">American</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Brownies -->
+<div class="recipe-card" data-category="dessert">
+  <img src="https://media.istockphoto.com/id/689260420/photo/delicious-homemade-brownie-with-chocolate-sauce-and-caramel-on-the-table-selective-focus.jpg?s=612x612&w=0&k=20&c=DckwrlL9Wr4oLBegrcjesdRL4ABzB8edODjPnT9EUxI=" alt="Brownies">
+  <span class="time-tag">45 min</span>
+  <div class="card-content">
+    <h3>Chocolate Brownies</h3>
+    <p class="rating">⭐ 4.9 (670)</p>
+    <p class="calories">🔥 460 cal</p>
+    <span class="tag">Dessert</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Fruit Custard -->
+<div class="recipe-card" data-category="dessert">
+  <img src="https://media.istockphoto.com/id/1345537300/photo/mango-custard-with-fresh-strawberry.jpg?s=612x612&w=0&k=20&c=1NtCs6FkIRpedA3MBCzolFZWxYsoZ1V-np-X0CW-7cM=" alt="Fruit Custard">
+  <span class="time-tag">20 min</span>
+  <div class="card-content">
+    <h3>Fruit Custard</h3>
+    <p class="rating">⭐ 4.6 (540)</p>
+    <p class="calories">🔥 250 cal</p>
+    <span class="tag">Indian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+
+<!--  Panna Cotta -->
+<div class="recipe-card" data-category="dessert">
+  <img src="https://media.istockphoto.com/id/1618651370/photo/panna-cotta-with-raspberry-jelly-and-mint-leaves-in-glass-glasses-on-a-white-table.jpg?s=612x612&w=0&k=20&c=kSQqCjQ4JRMqbFavN81JWZgzzFBNit_J7I60gPxfBQ8=" alt="Panna Cotta">
+  <span class="time-tag">25 min</span>
+  <div class="card-content">
+    <h3>Panna Cotta</h3>
+    <p class="rating">⭐ 4.7 (490)</p>
+    <p class="calories">🔥 270 cal</p>
+    <span class="tag">Italian</span>
+    <button class="view-btn">View ➜</button>
+  </div>
+</div>
+</section>
+<div id="recipe-popup" class="popup">
+  <div class="popup-content">
+    <span id="close-popup">&times;</span>
+
+    <!-- Recipe Title -->
+    <h2 class="popup-title"></h2>
+
+    <!-- Recipe Image -->
+    <img class="popup-image" src="https://cdn.pixabay.com/photo/2024/04/21/18/43/ai-generated-8711271_1280.jpg" alt="Recipe Image">
+
+    <!-- Two Column Layout -->
+    <div class="popup-details">
+      <div class="popup-left">
+        <h3>Ingredients</h3>
+        <ul class="ingredients"></ul>
+      </div>
+      <div class="popup-right">
+        <h3>Instructions</h3>
+        <ol class="instructions"></ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
